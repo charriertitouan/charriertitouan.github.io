@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Titouan Charrier — Élève-Ingénieur Généraliste | Portfolio</title>
+  <meta name="description" content="Portfolio de Titouan Charrier — Alternant ingénieur généraliste à l'ICAM (OTIS), diplômé BUT GMP (Uxello). Conception mécanique, mécatronique, industrialisation et automatisation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Accueil Titouan Charrier">
+        <span class="brand-last">CHARRIER</span>
+        <span class="brand-first">TITOUAN</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Navigation principale">
+        <a href="#projets">Projets</a>
+        <a href="#maker">Projets Perso</a>
+        <a href="#parcours">Parcours</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (reprend la DA du CV) -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Alternant Ingénieur ICAM &bull; Promo 2027
+          </div>
+
+          <h1 class="hero-title">
+            <span class="name-last">CHARRIER</span>
+            <span class="name-first">TITOUAN</span>
+          </h1>
+
+          <p class="hero-lead">
+            Alternant ingénieur généraliste à l'<strong class="accent-tag">ICAM</strong> chez <strong class="accent-tag">OTIS</strong>, titulaire d'un BUT Génie Mécanique et Productique (<strong class="accent-tag">Uxello</strong>), avec <strong>5 ans d'expérience en alternance</strong> dans des environnements industriels.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">Voir mes réalisations</a>
+            <a href="assets/CV_Titouan_Charrier.pdf" class="btn btn-outline" download>Télécharger le CV (PDF)</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">5 ans</span>
+              <span class="metric-label">d'expérience en alternance</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">OTIS &bull; Uxello</span>
+              <span class="metric-label">Chantier, BE &amp; Digitalisation</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">Polyvalence</span>
+              <span class="metric-label">CAO, Mécatronique &amp; Terrain</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-frame">
+            <!-- Remplacez assets/photo.jpg par votre photo de profil du CV -->
+            <img
+              src="assets/photo.jpg"
+              alt="Portrait de Titouan Charrier"
+              class="avatar-img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="avatar-fallback" aria-hidden="true">
+              <span>TC</span>
+              <small>assets/photo.jpg</small>
+            </div>
+          </div>
+
+          <div class="hero-meta-card">
+            <div class="meta-row">
+              <span class="meta-k">PROFIL</span>
+              <span class="meta-v">23 ans &bull; Nantes / Vendée</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-k">ANGLAIS</span>
+              <span class="meta-v">B2 (TOEIC)</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-k">ENGAGEMENT</span>
+              <span class="meta-v">Sauveteur en mer (SNSM)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets Techniques & Industriels -->
+    <section id="projets" class="section section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">P R O J E T S &nbsp; &amp; &nbsp; R É A L I S A T I O N S</p>
+          <div class="section-title-row">
+            <h2 class="section-title">Sélection technique</h2>
+            <p class="section-subtitle">
+              Une sélection ciblée de projets industriels et académiques chiffrés. Cliquez sur une fiche pour consulter le détail technique.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filtres -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrer les projets">
+          <button class="filter-btn active" type="button" data-filter="featured" role="tab" aria-selected="true">
+            Sélection recruteur <span class="count">6</span>
+          </button>
+          <button class="filter-btn" type="button" data-filter="meca" role="tab" aria-selected="false">
+            Mécanique &amp; CAO
+          </button>
+          <button class="filter-btn" type="button" data-filter="mecatronique" role="tab" aria-selected="false">
+            Mécatronique &amp; Énergie
+          </button>
+          <button class="filter-btn" type="button" data-filter="indus" role="tab" aria-selected="false">
+            Indus &amp; Digitalisation
+          </button>
+          <button class="filter-btn" type="button" data-filter="all" role="tab" aria-selected="false">
+            Tous les projets <span class="count">11</span>
+          </button>
+        </div>
+
+        <!-- Grille de projets -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. Automatisation DOE OTIS (Phare) -->
+          <article class="project-card reveal" data-featured="true" data-category="indus" data-project-id="otis-doe">
+            <div class="card-media">
+              <video autoplay loop muted playsinline preload="metadata">
+                <source src="assets/video_audit.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">Alternance OTIS &bull; 2024–2027</span>
+                <span class="card-metric">&minus;70 % temps visé</span>
+              </div>
+              <h3 class="card-title">Automatisation des DOE de fin de chantier (A4.8)</h3>
+              <p class="card-desc">
+                Conception et déploiement d'un flux automatisé pour générer, standardiser et structurer les Dossiers des Ouvrages Exécutés (~300 DOE/mois).
+              </p>
+              <ul class="card-highlights">
+                <li>Architecture automatisée sous <strong>Power Automate</strong> &amp; <strong>SharePoint</strong></li>
+                <li>En parallèle du suivi terrain en milieu hospitalier (CHU de Nantes)</li>
+              </ul>
+              <div class="card-tags">
+                <span>Power Automate</span>
+                <span>SharePoint</span>
+                <span>Gestion de flux</span>
+                <span>Lean / Digitalisation</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="otis-doe">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Coupe de France de Robotique (Phare) -->
+          <article class="project-card reveal" data-featured="true" data-category="mecatronique" data-project-id="robotique">
+            <div class="card-media">
+              <video class="video-rotate-90" autoplay loop muted playsinline preload="metadata">
+                <source src="assets/video_robot.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">Icam P2027 &bull; 4A</span>
+                <span class="card-metric">Chef de projet</span>
+              </div>
+              <h3 class="card-title">Coupe de France de Robotique (Robot &amp; PAMI)</h3>
+              <p class="card-desc">
+                Pilotage pluridisciplinaire et conception électronique complète d'un robot autonome principal et d'un robot secondaire PAMI éco-conçu.
+              </p>
+              <ul class="card-highlights">
+                <li>Coordination mécanique, électronique, embarqué &amp; design</li>
+                <li>Routage de cartes sous <strong>KiCad</strong> &amp; châssis bois/PLA (fablab)</li>
+              </ul>
+              <div class="card-tags">
+                <span>Gestion de projet</span>
+                <span>KiCad (PCB)</span>
+                <span>Mécatronique</span>
+                <span>Éco-conception</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="robotique">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. Réducteur Marin (Phare) -->
+          <article class="project-card reveal" data-featured="true" data-category="meca indus" data-project-id="reducteur-marin">
+            <div class="card-media">
+              <video autoplay loop muted playsinline preload="metadata" poster="assets/reducteur-MEP.png">
+                <source src="assets/reducteur-video.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">BUT GMP &bull; IUT de Nantes</span>
+                <span class="card-metric">CAO &amp; RDM</span>
+              </div>
+              <h3 class="card-title">Conception d'un Réducteur Marin</h3>
+              <p class="card-desc">
+                Étude et conception complète d'un réducteur mécanique pour application marine, de l'analyse fonctionnelle jusqu'à la modélisation 3D et mise en plan.
+              </p>
+              <ul class="card-highlights">
+                <li>Dimensionnement mécanique des arbres, engrenages et roulements (RDM)</li>
+                <li>Modélisation 3D sous <strong>CAO</strong>, cotation fonctionnelle &amp; FAO</li>
+              </ul>
+              <div class="card-tags">
+                <span>CAO</span>
+                <span>Transmission</span>
+                <span>RDM</span>
+                <span>Cotation / FAO</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="reducteur-marin">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Châssis Karting (Phare) -->
+          <article class="project-card reveal" data-featured="true" data-category="meca indus" data-project-id="chassis-kart">
+            <div class="card-media">
+              <img
+                src="assets/kart.png"
+                alt="Analyse par éléments finis (Von Mises) du châssis tubulaire de karting"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">BUT GMP 3</span>
+                <span class="card-metric">22 kg &bull; 30 000 N</span>
+              </div>
+              <h3 class="card-title">Reconception d'un Châssis Tubulaire de Karting</h3>
+              <p class="card-desc">
+                Conception mécanique en tubes 25CrMo4 et tôles Strenx avec raideur en torsion calibrée à 180 Nm/&deg;, validation FEA et gamme complète chiffrée.
+              </p>
+              <ul class="card-highlights">
+                <li>Validation éléments finis en virage et crash frontal (30 000 N)</li>
+                <li>Gamme de fabrication complète chiffrée à <strong>313,02 &euro; / unité</strong></li>
+              </ul>
+              <div class="card-tags">
+                <span>CAO / FEA</span>
+                <span>Acier 25CrMo4</span>
+                <span>Industrialisation</span>
+                <span>Chiffrage</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="chassis-kart">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Cocktail Vision (Phare) -->
+          <article class="project-card reveal" data-featured="true" data-category="mecatronique indus" data-project-id="cocktail-vision">
+            <div class="card-media card-media-empty" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">Icam P2027 &bull; MSI 2026</span>
+                <span class="card-metric">&minus;23 % conso</span>
+              </div>
+              <h3 class="card-title">Afficheur LED &amp; Autonomie PV (Cocktail Vision)</h3>
+              <p class="card-desc">
+                Optimisation énergétique et Analyse du Cycle de Vie (niveau 3) d'un mobilier urbain LED double face de 2 m&sup2; couplé à un panneau solaire bifacial de 500 Wc.
+              </p>
+              <ul class="card-highlights">
+                <li>Conception &amp; impression 3D d'un cône de mesure optique</li>
+                <li>Gain de <strong>&minus;68 %</strong> d'impact carbone via batterie remanufacturée (VoltR)</li>
+              </ul>
+              <div class="card-tags">
+                <span>Métrologie optique</span>
+                <span>Impression 3D</span>
+                <span>ACV Niveau 3</span>
+                <span>ADEME</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="cocktail-vision">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Préhension Robotisée MOCN (Phare) -->
+          <article class="project-card reveal" data-featured="true" data-category="meca mecatronique indus" data-project-id="prehension-mocn">
+            <div class="card-media">
+              <img
+                src="assets/prehension.png"
+                alt="Préhension pneumatique et bridage robotisé sur MOCN"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">BUT GMP &bull; AMPM</span>
+                <span class="card-metric">Répétabilité 3 &mu;m</span>
+              </div>
+              <h3 class="card-title">Préhension Pneumatique &amp; Bridage Robotisé sur MOCN</h3>
+              <p class="card-desc">
+                Automatisation du transfert et du bridage isostatique d'un montage d'usinage de 15,1 kg par robot 6 axes sur machine-outil à commande numérique.
+              </p>
+              <ul class="card-highlights">
+                <li>Coupleur pneumatique <strong>Schunk</strong> &amp; point zéro <strong>Norelem</strong></li>
+                <li>Maintien rigide sous effort de coupe de 4 000 N (cible &lt; 5 &mu;m)</li>
+              </ul>
+              <div class="card-tags">
+                <span>Robotique 6 axes</span>
+                <span>Pneumatique</span>
+                <span>Isostatisme</span>
+                <span>Tolérancement</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="prehension-mocn">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 7. Variateurs d'Ascenseurs (Complémentaire) -->
+          <article class="project-card is-hidden reveal" data-featured="false" data-category="mecatronique" data-project-id="variateurs-otis">
+            <div class="card-media">
+              <img
+                src="assets/variateur.jpg"
+                alt="Variateur de fréquence OTIS OVF10 SAC"
+                class="media-contain"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">Icam P2027 / OTIS</span>
+                <span class="card-metric">R&amp;D Appliquée</span>
+              </div>
+              <h3 class="card-title">Étude Scientifique : Variateurs de Fréquence</h3>
+              <p class="card-desc">
+                Analyse de l'influence des paramètres PWM, rampes et filtres EMI sur le rendement énergétique et le confort acoustique/vibratoire en cabine.
+              </p>
+              <ul class="card-highlights">
+                <li>Compromis pertes par commutation vs émissions harmoniques</li>
+                <li>Souplesse mécanique lors des phases transitoires</li>
+              </ul>
+              <div class="card-tags">
+                <span>Électrotechnique</span>
+                <span>PWM / EMI</span>
+                <span>Confort vibratoire</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="variateurs-otis">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 8. Mono-Amortisseur SAE 1.3 (Complémentaire) -->
+          <article class="project-card is-hidden reveal" data-featured="false" data-category="meca" data-project-id="mono-amortisseur">
+            <div class="card-media">
+              <img
+                src="assets/projet-mono-amortisseur.PNG"
+                alt="Modélisation 3D de la suspension mono-amortisseur et barre anti-roulis"
+                loading="lazy"
+              />
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">BUT GMP &bull; SAE 1.3</span>
+                <span class="card-metric">Maquette &rarr; Proto</span>
+              </div>
+              <h3 class="card-title">Suspension Mono-Amortisseur &amp; Barre Anti-Roulis</h3>
+              <p class="card-desc">
+                Remplacement d'une suspension double combiné par un système centralisé à renvoi/couteau, de l'analyse fonctionnelle au prototype physique.
+              </p>
+              <ul class="card-highlights">
+                <li>Diagramme Pieuvre : dissocier pompage et roulis sans parasiter la direction</li>
+                <li>Modélisation 3D complète et itérations d'allègement post-essais</li>
+              </ul>
+              <div class="card-tags">
+                <span>Cinématique</span>
+                <span>Analyse fonctionnelle</span>
+                <span>Prototypage</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="mono-amortisseur">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 9. Éco-Conception & ACV Comparatives (Complémentaire) -->
+          <article class="project-card is-hidden reveal" data-featured="false" data-category="indus" data-project-id="acv-contenants">
+            <div class="card-media card-media-empty" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">BUT GMP &amp; Icam</span>
+                <span class="card-metric">Méthode CML</span>
+              </div>
+              <h3 class="card-title">Études d'Éco-Conception &amp; ACV Comparatives</h3>
+              <p class="card-desc">
+                Analyse multicritère (empreinte carbone, énergie grise, acidification, eutrophisation) comparant des contenants PET, verre/liège et multicouche.
+              </p>
+              <ul class="card-highlights">
+                <li>Modélisation sous <strong>SolidWorks Sustainability</strong> (85 g éq. CO<sub>2</sub> / 1,5 L PET)</li>
+                <li>Détermination des seuils de réutilisation pour amortissement environnemental</li>
+              </ul>
+              <div class="card-tags">
+                <span>SolidWorks Sustainability</span>
+                <span>ACV</span>
+                <span>Méthode CML</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="acv-contenants">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 10. Réseaux Hydrauliques Sprinkler (Complémentaire - fin de liste) -->
+          <article class="project-card is-hidden reveal" data-featured="false" data-category="meca" data-project-id="uxello-sprinkler">
+            <div class="card-media card-media-empty" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">Alternance Uxello &bull; 2022–2024</span>
+                <span class="card-metric">APSAD / NFPA</span>
+              </div>
+              <h3 class="card-title">Réseaux Hydrauliques Sprinkler (Bureau d'Études)</h3>
+              <p class="card-desc">
+                Modélisation 2D/3D et calculs hydrauliques de réseaux de protection incendie industrielle et tertiaire sur des sites majeurs.
+              </p>
+              <ul class="card-highlights">
+                <li>Plans d'exécution &amp; isométriques sous <strong>AutoCAD</strong> et <strong>Revit</strong></li>
+                <li>Dimensionnement sous <strong>SprinklCalc</strong> (SMITED 79, Scania Angers)</li>
+              </ul>
+              <div class="card-tags">
+                <span>AutoCAD</span>
+                <span>Revit (BIM)</span>
+                <span>SprinklCalc</span>
+                <span>Hydraulique</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="uxello-sprinkler">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 11. Bâtiments & Villes Durables (Complémentaire - fin de liste) -->
+          <article class="project-card is-hidden reveal" data-featured="false" data-category="indus" data-project-id="bvd-residence">
+            <div class="card-media card-media-empty" aria-hidden="true"></div>
+            <div class="card-content">
+              <div class="card-top">
+                <span class="card-badge">Icam P2027 &bull; BVD</span>
+                <span class="card-metric">Bas-Carbone</span>
+              </div>
+              <h3 class="card-title">Résidence Collaborative Bas-Carbone (BVD)</h3>
+              <p class="card-desc">
+                Avant-projet d'habitat collectif durable intégrant l'étude de la régulation hygrothermique passive des parois et le pilotage collaboratif.
+              </p>
+              <ul class="card-highlights">
+                <li>Conception architecturale durable &amp; transfert hygrothermique</li>
+                <li>Coordination et suivi de projet sous <strong>ClickUp</strong></li>
+              </ul>
+              <div class="card-tags">
+                <span>Éco-conception</span>
+                <span>Thermique bâtiment</span>
+                <span>ClickUp</span>
+              </div>
+              <button class="card-link" type="button" data-open-modal="bvd-residence">
+                Consulter la fiche technique <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-footer reveal">
+          <button type="button" id="toggle-all-btn" class="btn btn-outline">
+            Afficher aussi les 5 projets complémentaires
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets Personnels / Maker -->
+    <section id="maker" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">A T E L I E R &nbsp; &amp; &nbsp; P R O J E T S &nbsp; P E R S O N N E L S</p>
+          <div class="section-title-row">
+            <h2 class="section-title">Réalisations "Maker"</h2>
+            <p class="section-subtitle">
+              Passer de la conception sur écran à la réalisation concrète : des projets autonomes mêlant agencement, électricité et fabrication sur mesure.
+            </p>
+          </div>
+        </div>
+
+        <div class="maker-grid">
+          <article class="maker-card reveal">
+            <div class="maker-media" aria-label="Aménagement complet du van avant et après">
+              <img
+                src="assets/van.jpg"
+                alt="Aménagement complet du van avant et après"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="card-media-fallback">
+                <span class="fallback-title">Photo Van</span>
+                <code>assets/van.jpg</code>
+              </div>
+            </div>
+            <div class="maker-body">
+              <div class="card-top">
+                <span class="card-badge">Projet Personnel &bull; Autonomie</span>
+              </div>
+              <h3 class="card-title">Aménagement complet d'un Van</h3>
+              <p class="card-desc">
+                Conception et fabrication intégrale de l'aménagement intérieur : plans d'agencement, menuiserie, isolation et dimensionnement électrique autonome.
+              </p>
+              <div class="card-tags">
+                <span>Agencement &amp; Plans</span>
+                <span>Électricité embarquée</span>
+                <span>Menuiserie</span>
+                <span>Gestion de budget</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="maker-card reveal">
+            <div class="maker-media" aria-label="Borne d'arcade sur mesure">
+              <img
+                src="assets/arcade.png"
+                alt="Borne d'arcade sur mesure Street Fighter II"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="card-media-fallback">
+                <span class="fallback-title">Photo Borne d'Arcade</span>
+                <code>assets/arcade.png</code>
+              </div>
+            </div>
+            <div class="maker-body">
+              <div class="card-top">
+                <span class="card-badge">Projet Personnel &bull; Fabrication</span>
+              </div>
+              <h3 class="card-title">Borne d'Arcade sur mesure</h3>
+              <p class="card-desc">
+                Fabrication complète d'un caisson bois sur mesure, intégration écran/audio, câblage des contrôles arcade et configuration logicielle complète.
+              </p>
+              <div class="card-tags">
+                <span>CAO / Découpe</span>
+                <span>Câblage IHM</span>
+                <span>Intégration système</span>
+                <span>Finitions</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parcours : Expériences & Formation (Timeline fidèle au CV) -->
+    <section id="parcours" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">P A R C O U R S</p>
+          <div class="section-title-row">
+            <h2 class="section-title">Expériences &amp; Formation</h2>
+            <p class="section-subtitle">
+              Un double cursus technique et terrain construit sur 5 années d'alternance continue.
+            </p>
+          </div>
+        </div>
+
+        <div class="parcours-grid">
+          <!-- Colonne Expériences -->
+          <div class="timeline-col reveal">
+            <h3 class="timeline-heading">EXPÉRIENCES PROFESSIONNELLES</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="timeline-role">
+                  INGÉNIEUR CHANTIER — ALTERNANCE <span class="org-tag">(OTIS / ICAM)</span>
+                </div>
+                <div class="timeline-meta">2024 – Aujourd'hui &nbsp;|&nbsp; Carquefou</div>
+                <ul class="timeline-list">
+                  <li>Conception et développement d'outils de gestion ou d'automatisation pour piloter des chantiers et des flux <span class="org-tag">(OTIS)</span>.</li>
+                  <li>Missions HSE : prévention des risques, suivi de la sécurité et audits <span class="org-tag">(OTIS)</span>.</li>
+                  <li>Chef de projet d'une équipe relevant le défi de la Coupe de France de robotique, développement de robots autonomes <span class="org-tag">(ICAM)</span>.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="timeline-role">
+                  TECHNICIEN BUREAU D'ÉTUDES — ALTERNANCE <span class="org-tag">(UXELLO / IUT)</span>
+                </div>
+                <div class="timeline-meta">2021 – 2024 &nbsp;|&nbsp; Sautron</div>
+                <ul class="timeline-list">
+                  <li>Alternance en bureau d'études : dimensionnement, calculs de réseaux hydrauliques et CAO en protection incendie <span class="org-tag">(UXELLO)</span>.</li>
+                  <li>Projets de conception : réducteur marin, système de préhension pneumatique industriel, éco-conception <span class="org-tag">(IUT)</span>.</li>
+                  <li>Réalisation de pièces d'usinage via CAO puis FAO <span class="org-tag">(IUT)</span>.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="timeline-role">NAGEUR-SAUVETEUR (SNSM)</div>
+                <div class="timeline-meta">2021 – 2023 &nbsp;|&nbsp; Les Sables-d'Olonne</div>
+                <ul class="timeline-list">
+                  <li>Bénévole, saisonnier puis en week-ends : gestion de crise, travail d'équipe et réactivité.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Colonne Formation -->
+          <div class="timeline-col reveal">
+            <h3 class="timeline-heading">FORMATION</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="timeline-role">ÉCOLE D'INGÉNIEUR GÉNÉRALISTE EN ALTERNANCE</div>
+                <div class="timeline-meta">2024 – 2027</div>
+                <p class="timeline-desc">ICAM — Formation d'ingénieur généraliste en alternance (Promo 2B P2027).</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="timeline-role">BACHELOR EN GÉNIE MÉCANIQUE ET PRODUCTIQUE (BUT GMP)</div>
+                <div class="timeline-meta">2021 – 2024</div>
+                <p class="timeline-desc">IUT de Nantes en alternance chez Uxello (VINCI Energies).</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="timeline-role">SAUVETEUR EN MER</div>
+                <div class="timeline-meta">2021 – 2023</div>
+                <p class="timeline-desc">SNSM des Sables-d'Olonne.</p>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <div class="timeline-role">BACCALAURÉAT MATHS - PHYSIQUE</div>
+                <div class="timeline-meta">2021</div>
+                <p class="timeline-desc">Lycée Savary de Mauléon.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences & Atouts -->
+    <section id="competences" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-kicker">C O M P É T E N C E S</p>
+          <div class="section-title-row">
+            <h2 class="section-title">Socle technique &amp; transversal</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>CAO, Conception &amp; Dimensionnement</h3>
+            <p>SolidWorks, CATIA, AutoCAD, Revit, RDM, éléments finis (FEA), analyse fonctionnelle.</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Mécatronique</h3>
+            <p>Intégration de systèmes, robotique, pneumatique, électronique, routage PCB (KiCad).</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Industrialisation</h3>
+            <p>FAO, procédés de fabrication, gammes d'usinage, prototypage rapide et mise au point.</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Gestion de Projet</h3>
+            <p>Cahier des charges, coordination d'équipe, KPI et suivi de projet (Excel, Power BI, Power Automate, ClickUp).</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Amélioration Continue</h3>
+            <p>Lean, automatisation de flux, éco-conception &amp; Analyse du Cycle de Vie (ACV).</p>
+          </div>
+          <div class="skill-card skill-card-highlight reveal">
+            <h3>Atouts &amp; Langues</h3>
+            <p><strong>Polyvalence</strong> technique &amp; terrain &bull; Autonomie &bull; Vision transversale &bull; <strong>Anglais B2 (TOEIC)</strong> &bull; Français natal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-inner reveal">
+        <div>
+          <p class="section-kicker">C O N T A C T</p>
+          <h2 class="section-title">Échangeons sur vos projets</h2>
+          <p class="section-subtitle">
+            Disponible pour discuter d'opportunités en ingénierie mécanique, mécatronique, industrialisation ou gestion de projets techniques.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <a href="mailto:titouan.charrier@orange.fr" class="contact-item">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">titouan.charrier@orange.fr</span>
+          </a>
+          <a href="tel:+33662334923" class="contact-item">
+            <span class="contact-label">Téléphone</span>
+            <span class="contact-value">+33 6.62.33.49.23</span>
+          </a>
+          <a href="https://www.linkedin.com/in/titouancharrier" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/titouancharrier</span>
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/&lt;votre-pseudo&gt;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Titouan Charrier — Portfolio Ingénierie</span>
+      <a href="#top" class="back-top">Haut de page &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Modale Fiche Technique -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fermer la fiche">&times;</button>
+      <div class="modal-eyebrow" id="modal-eyebrow"></div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <div class="modal-metrics" id="modal-metrics"></div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-tags" id="modal-tags"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

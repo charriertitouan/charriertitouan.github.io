@@ -445,7 +445,8 @@ a {
   color: #0b223d;
 }
 
-.section-dark .project-card {
+.section-dark .project-card,
+.section-dark .skill-card {
   border-color: rgba(255, 255, 255, 0.14);
   box-shadow: 0 10px 25px -8px rgba(2, 6, 23, 0.45);
 }
@@ -724,18 +725,18 @@ a {
 }
 
 /* ==========================================================================
-   Maker / Projets Perso
+   Maker / Projets Perso (Grille 3 colonnes)
    ========================================================================== */
 
 .maker-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
 }
 
 .maker-card {
-  display: grid;
-  grid-template-columns: 0.9fr 1.2fr;
+  display: flex;
+  flex-direction: column;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -745,48 +746,45 @@ a {
 }
 
 .maker-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-4px);
   box-shadow: var(--shadow-md);
 }
 
 .maker-media {
-  background: #f8fafc;
-  min-height: 260px;
-  max-height: 360px;
-  padding: 0.75rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-right: 1px solid var(--border);
+  background: #0a0a0a;
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
 }
 
 .maker-media img {
   width: 100%;
   height: 100%;
-  max-height: 336px;
-  object-fit: contain;
-  border-radius: 6px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
 }
 
-.maker-placeholder {
-  padding: 1rem;
-  text-align: center;
+.maker-card:hover .maker-media img {
+  transform: scale(1.03);
 }
 
-.placeholder-tag {
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: var(--ink-muted);
-  border: 1px dashed var(--border-strong);
-  padding: 0.45rem 0.65rem;
-  border-radius: 6px;
-  display: inline-block;
+.maker-media img.maker-img-van {
+  object-position: center 62%;
+}
+
+.maker-media img.maker-img-drone {
+  object-position: center 45%;
 }
 
 .maker-body {
-  padding: 1.35rem;
+  padding: 1.35rem 1.45rem 1.45rem;
   display: flex;
   flex-direction: column;
+  flex: 1;
 }
 
 /* ==========================================================================
@@ -1180,8 +1178,7 @@ a {
 @media (max-width: 960px) {
   .hero-layout,
   .parcours-grid,
-  .contact-inner,
-  .maker-grid {
+  .contact-inner {
     grid-template-columns: 1fr;
   }
 
@@ -1198,6 +1195,7 @@ a {
   }
 
   .projects-grid,
+  .maker-grid,
   .skills-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1227,18 +1225,10 @@ a {
   }
 
   .projects-grid,
+  .maker-grid,
   .skills-grid,
   .contact-cards,
   .hero-metrics {
     grid-template-columns: 1fr;
-  }
-
-  .maker-card {
-    grid-template-columns: 1fr;
-  }
-
-  .maker-media {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
   }
 }

@@ -5,32 +5,32 @@
 const PROJECT_DETAILS = {
   'cocktail-vision': {
     eyebrow: 'Icam P2027 • Module MSI (2026) • Partenaire : Cocktail Vision (Landeronde)',
-    title: 'Afficheur LED & Autonomie PV — Efficacité Énergétique & ACV',
-    metrics: ['−23 % conso électrique', '−68 % impact carbone fab.', 'ACV Niveau 3 (8 ans)', 'Livrables ADEME'],
+    title: 'Afficheur LED hybride : mesure, bilan énergétique et simulation d’autonomie photovoltaïque',
+    metrics: ['−23 % conso à luminance égale', '≈ 30 % d’autonomie annuelle projetée, à Nantes'],
     sections: [
       {
         heading: 'Problématique',
-        text: 'Évaluer et optimiser la performance énergétique et l’autonomie solaire d’un afficheur LED urbain double face de 2 m² (24 modules 288 × 288 mm) couplé à un panneau photovoltaïque bifacial de 500 Wc.'
+        text: 'Hybrider un afficheur LED urbain de 2 m² (24 modules 288 × 288 mm) avec un panneau photovoltaïque de 500 Wc relié au réseau, et chiffrer le gain énergétique dans le cadre d’un programme ADEME France 2030.'
       },
       {
         heading: 'Démarche expérimentale & Ingénierie système',
-        text: 'Conception et impression 3D d’un cône de mesure optique pour isoler la lumière ambiante lors des relevés à iso-luminosité. Suivi du cahier des charges du mobilier Seven d’Arcomat (acier/aluminium/polycarbonate), développement d’un outil de simulation annuelle d’autonomie et réalisation d’une ACV niveau 3 sur 8 ans d’exploitation (16 h/jour).'
+        text: 'Campagne de mesures de consommation et de production solaire (Qualistar+, essais par orientation, obstacles, heure et météo). Conception d’un cône optique sous SolidWorks, imprimé en 3D, pour comparer deux écrans à luminance égale sans influence de la lumière extérieure. Développement d’un outil de simulation annuelle de l’autonomie, selon le lieu, l’orientation, l’inclinaison et l’ombrage.'
       },
       {
         heading: 'Résultats obtenus',
-        text: 'Baisse de consommation électrique de −23 % par rapport aux modules de référence et gain de −68 % sur l’impact carbone de fabrication grâce à l’intégration d’une batterie LiFePO4 remanufacturée (10 kWh, VoltR) avec pilotage de charge indexé sur le mix électrique français.'
+        text: 'À luminance égale, les modules LED produits sur le site affichent −23 % de consommation par rapport aux modules importés de Chine (175 W contre 228 W sur 2 m²). Projection annuelle à Nantes : environ 30 % d’autonomie, soit un gain cumulé d’environ −45 % d’énergie prise au réseau.'
       }
     ],
-    tags: ['Métrologie optique', 'Impression 3D', 'Bilan énergétique', 'ACV Niveau 3', 'ADEME']
+    tags: ['Métrologie', 'Instrumentation', 'Hybridation photovoltaïque', 'Bilan énergétique', 'Simulation', 'Impression 3D', 'ADEME']
   },
   robotique: {
     eyebrow: 'Icam P2027 (4e année) • Rôle : Chef de projet & Référent Électronique',
     title: 'Coupe de France de Robotique — Robot Principal & PAMI',
-    metrics: ['Chef de projet', 'Routage KiCad', 'PAMI éco-conçu (Bois / PLA)'],
+    metrics: ['Chef de projet', 'Routage KiCad', 'PAMI éco-conçus (Bois / PLA)'],
     sections: [
       {
         heading: 'Pilotage d’équipe',
-        text: 'Coordination pluridisciplinaire des pôles mécanique, électronique, programmation embarquée et design industriel pour concevoir et intégrer un robot autonome principal et un robot secondaire (PAMI).'
+        text: 'Coordination pluridisciplinaire des pôles mécanique, électronique, programmation embarquée et design industriel pour concevoir et intégrer un robot autonome principal et des robots secondaires (PAMI).'
       },
       {
         heading: 'Conception électronique',
@@ -38,7 +38,7 @@ const PROJECT_DETAILS = {
       },
       {
         heading: 'Démarche d’éco-conception',
-        text: 'Optimisation des matériaux et procédés du PAMI via une structure en bois et polymère biosourcé PLA fabriquée au fablab (découpe laser et impression 3D), en alternative aux architectures traditionnelles en aluminium ou PVC.'
+        text: 'Optimisation des matériaux et procédés des robots secondaires (PAMI) via des structures en bois et polymère biosourcé PLA fabriquées au fablab (découpe laser et impression 3D), en alternative aux architectures traditionnelles en aluminium ou PVC.'
       }
     ],
     tags: ['Gestion de projet', 'KiCad (PCB)', 'Mécatronique', 'Fabrication Fablab', 'Éco-conception']
@@ -188,16 +188,16 @@ const PROJECT_DETAILS = {
     tags: ['Architecture durable', 'Régulation hygrothermique', 'ClickUp']
   },
   'acv-contenants': {
-    eyebrow: 'BUT GMP & Icam • SolidWorks Sustainability • Méthode CML',
+    eyebrow: 'BUT GMP & Icam • SolidWorks Sustainability & Ansys Granta EduPack • Méthode CML',
     title: 'Études d’Éco-Conception & Analyses du Cycle de Vie Comparatives',
-    metrics: ['Méthode CML', '85 g éq. CO₂ (PET 1,5 L)', 'Seuils de réutilisation'],
+    metrics: ['Ansys Granta EduPack', 'Méthode CML', '85 g éq. CO₂ (PET 1,5 L)', 'Seuils de réutilisation'],
     sections: [
       {
         heading: 'Bilan comparatif de contenants',
-        text: 'Évaluation multicritère selon la méthode CML (empreinte carbone, énergie grise, acidification de l’air, eutrophisation) comparant une bouteille PET de 34 g (85 g éq. CO₂ pour 1,5 L), une gourde en verre avec bouchon en liège et une alternative multicouche carton/aluminium, afin de déterminer les seuils de réutilisation permettant l’amortissement environnemental.'
+        text: 'Évaluation multicritère selon la méthode CML sous SolidWorks Sustainability et Ansys Granta EduPack (empreinte carbone, énergie grise, acidification de l’air, eutrophisation) comparant une bouteille PET de 34 g (85 g éq. CO₂ pour 1,5 L), une gourde en verre avec bouchon en liège et une alternative multicouche carton/aluminium, afin de déterminer les seuils de réutilisation permettant l’amortissement environnemental.'
       }
     ],
-    tags: ['SolidWorks Sustainability', 'Méthode CML', 'ACV', 'Éco-conception']
+    tags: ['Ansys Granta EduPack', 'SolidWorks Sustainability', 'Méthode CML', 'ACV', 'Éco-conception']
   }
 };
 
